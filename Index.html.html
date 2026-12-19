@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Gift for Ikchuu ✧</title>
+<style>
+:root{--pink:#ffb7d2;--rose:#f477a8;--cream:#fff5f8;--ink:#53364b;--lav:#d8c9ff;--night:#211b3c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:#fff5fa;overflow-x:hidden}
+button{font:inherit;cursor:pointer;border:0}
+.screen{min-height:100vh;display:none;position:relative;overflow:hidden}.screen.active{display:flex}
+#intro{align-items:center;justify-content:center;text-align:center;background:radial-gradient(circle at 20% 20%,#ffe3f0,transparent 30%),radial-gradient(circle at 80% 70%,#e6ddff,transparent 35%),linear-gradient(135deg,#fff6fb,#f2eaff)}
+.sparkle{position:absolute;color:#fff;font-size:22px;animation:twinkle 3s infinite ease-in-out;pointer-events:none;text-shadow:0 0 12px #e7a4d1}
+@keyframes twinkle{0%,100%{opacity:.35;transform:scale(.8)}50%{opacity:1;transform:scale(1.2)}}
+.intro-card{position:relative;z-index:2;padding:30px 22px;max-width:560px}.eyebrow{letter-spacing:4px;text-transform:uppercase;font:12px Arial,sans-serif;color:#b56d9c}
+h1{font-size:clamp(2.5rem,8vw,5rem);font-weight:normal;line-height:1.02;margin:18px 0;color:#884d79}h1 em{color:#e47fae;font-style:italic}.sub{font-size:1.15rem;line-height:1.6;color:#8d6b87}
+.gift{font-size:82px;display:block;margin:20px auto 26px;filter:drop-shadow(0 12px 15px #e8a8c7);animation:bob 2.8s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-12px) rotate(3deg)}}
+.primary{padding:14px 24px;border-radius:50px;background:linear-gradient(120deg,#e982b2,#b89cff);color:white;box-shadow:0 8px 24px #d9a5cb66;transition:.2s}.primary:hover{transform:translateY(-3px);box-shadow:0 12px 28px #d9a5cb88}
+#world{background:linear-gradient(#262044,#493c68 55%,#8c668a);color:#fff4fa;display:block;padding:28px 18px 55px}
+.world-head{text-align:center;position:relative;z-index:2}.world-head h2{font-size:clamp(2.2rem,7vw,4rem);font-weight:normal;margin:10px 0}.world-head p{color:#e6d8f4}
+.moon{position:absolute;right:12%;top:30px;width:70px;height:70px;border-radius:50%;background:#fff0cb;box-shadow:0 0 50px #fff0c977}
+.map{max-width:850px;margin:28px auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;position:relative;z-index:2}
+.room{min-height:150px;border:1px solid #ffffff40;border-radius:24px;padding:22px 18px;background:#ffffff12;backdrop-filter:blur(8px);color:#fff;text-align:left;transition:.25s;box-shadow:inset 0 1px #ffffff20}
+.room:hover{transform:translateY(-5px) scale(1.015);background:#ffffff22}.room .emoji{font-size:34px;display:block;margin-bottom:10px}.room strong{font-size:1.25rem;font-weight:normal}.room small{display:block;margin-top:7px;color:#e6d9f4;font:12px Arial,sans-serif;line-height:1.5}
+.footer{text-align:center;color:#d9c8e8;font-size:13px;margin-top:22px}
+.modal{position:fixed;inset:0;background:#1d1639cc;z-index:10;display:none;align-items:center;justify-content:center;padding:18px}.modal.show{display:flex}.modal-card{width:min(680px,100%);max-height:88vh;overflow:auto;background:#fff8fc;border-radius:28px;padding:28px;color:#68445d;box-shadow:0 25px 80px #10091d80;position:relative}.close{position:absolute;right:16px;top:13px;background:#f6dce9;color:#8b5575;border-radius:50%;width:34px;height:34px;font-size:20px}.modal-card h3{font-weight:normal;font-size:2rem;margin:6px 0 15px;color:#a65e88}.letter{font-size:1.1rem;line-height:1.9;white-space:pre-line}.note-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}.note{background:#fff0b9;padding:18px 14px;border-radius:8px;box-shadow:0 5px 15px #b68c8040;transform:rotate(-1deg);line-height:1.5}.note:nth-child(even){background:#f5d9ff;transform:rotate(2deg)}.memory{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.memory label{min-height:130px;border:2px dashed #e5b6d0;border-radius:16px;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;background:#fff0f7;color:#a86d8e;padding:8px}.memory img{width:100%;height:160px;object-fit:cover;border-radius:12px}.quiz{text-align:center}.quiz button{margin:7px;padding:12px 16px;border-radius:20px;background:#f2d8e8;color:#7e4d6b}.quiz button:hover{background:#eab8d4}.secret{background:linear-gradient(135deg,#ffe2f0,#e5dcff);padding:25px;border-radius:18px;text-align:center;font-size:1.25rem;line-height:1.7}
+@media(min-width:650px){.map{grid-template-columns:repeat(3,minmax(0,1fr))}.room:nth-child(2),.room:nth-child(5){transform:translateY(18px)}}
+@media(max-width:420px){.map{gap:10px}.room{padding:17px 13px;min-height:140px}.room small{font-size:11px}.modal-card{padding:24px 18px}.memory{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<section id="intro" class="screen active">
+<div class="intro-card">
+<div class="eyebrow">a tiny universe, made with love</div>
+<h1>A Little Gift<br>for <em>My Cutie Patootie</em></h1>
+<p class="sub">For Ikchuu 🌷<br>A small place full of little things that remind me of you.</p>
+<span class="gift">🎁</span>
+<button class="primary" onclick="openWorld()">Open your little universe ✨</button>
+<p class="sub" style="font-size:.85rem;margin-top:18px">made just for you · tap around and find surprises</p>
+</div>
+</section>
+<section id="world" class="screen">
+<div class="moon"></div>
+<div class="world-head"><div class="eyebrow" style="color:#e8c6e3">welcome to your own little galaxy</div><h2>Ikchuu's Universe ✧</h2><p>Every little door has a surprise inside.</p></div>
+<div class="map">
+<button class="room" onclick="showRoom('letter')"><span class="emoji">💌</span><strong>The Love Letter</strong><small>A little note from my heart</small></button>
+<button class="room" onclick="showRoom('memories')"><span class="emoji">🌷</span><strong>Memory Garden</strong><small>Our favorite moments & photos</small></button>
+<button class="room" onclick="showRoom('notes')"><span class="emoji">🧸</span><strong>Little Notes</strong><small>Reasons you're so special</small></button>
+<button class="room" onclick="showRoom('arcade')"><span class="emoji">🎮</span><strong>Love Arcade</strong><small>A tiny quiz just for you</small></button>
+<button class="room" onclick="showRoom('dream')"><span class="emoji">☁️</span><strong>Wish Cloud</strong><small>A wish for our future</small></button>
+<button class="room" onclick="showRoom('secret')"><span class="emoji">🔐</span><strong>Secret Room</strong><small>One last little surprise…</small></button>
+</div><div class="footer">you make ordinary days feel a little more magical ♡</div>
+</section>
+<div class="modal" id="modal" onclick="if(event.target===this)closeRoom()"><div class="modal-card"><button class="close" onclick="closeRoom()">×</button><div id="content"></div></div></div>
+<script>
+function openWorld(){document.getElementById('intro').classList.remove('active');document.getElementById('world').classList.add('active');}
+function closeRoom(){document.getElementById('modal').classList.remove('show')}
+const rooms={
+letter:`<div class="eyebrow">open when you need a smile</div><h3>To my Ikchuu 💗</h3><div class="letter">Hey, my Cutie Patootie 🌷
+
+I wanted to make you a little corner of the internet that feels like a warm hug on a cloudy day. A place full of tiny reminders that you matter, that your smile is precious, and that even the simplest moments can become special when they're shared with you.
+
+I hope this makes you smile the way you make my days brighter. You deserve all the soft, happy, lovely things in the world.
+
+With lots of love,
+Your favorite person ♡</div><p style="text-align:right">P.S. keep exploring—there are more surprises!</p>`,
+memories:`<div class="eyebrow">your own little scrapbook</div><h3>Memory Garden 🌷</h3><p>Tap a frame to add a photo from your phone. These stay in your browser while you explore; to keep them on the site for her, add the pictures into the website file before uploading.</p><div class="memory">${[1,2,3,4].map(n=>`<label id="frame${n}">📷<br>Add memory ${n}<input hidden type="file" accept="image/*" onchange="loadPhoto(event,'frame${n}')"></label>`).join('')}</div>`,
+notes:`<div class="eyebrow">tiny reminders, big feelings</div><h3>Little Notes 🧸</h3><div class="note-grid"><div class="note">Your smile can turn a whole day around ☀️</div><div class="note">You deserve kindness, always 🌷</div><div class="note">You make little moments feel magical ✨</div><div class="note">Never forget how wonderfully you are you 💗</div><div class="note">I'm cheering for you, even on tough days 🌈</div><div class="note">This tiny universe is yours to explore ☁️</div></div>`,
+arcade:`<div class="eyebrow">the very scientific love quiz</div><h3>Love Arcade 🎮</h3><div class="quiz" id="quiz"><p>Question 1: What is Ikchuu's superpower?</p><button onclick="answer('correct')">Making everything cuter ✨</button><button onclick="answer('correct')">Being wonderfully herself 🌷</button><button onclick="answer('correct')">All of the above 💗</button></div>`,
+dream:`<div class="eyebrow">a wish tucked into a cloud</div><h3>Wish Cloud ☁️</h3><div class="secret">I wish for us to keep collecting little happy moments, cheering each other on, laughing at silly things, and making lovely memories—one day at a time. 🌙</div>`,
+secret:`<div class="eyebrow">you found the secret!</div><h3>One last surprise 🔐</h3><div class="secret">If you ever forget how special you are, come back to this little universe.<br><br>It's just a tiny reminder that someone wanted to make you smile today. 💖<br><br><span style="font-size:2.2rem">🌸✨🫶✨🌸</span></div>`
+};
+function showRoom(name){document.getElementById('content').innerHTML=rooms[name];document.getElementById('modal').classList.add('show')}
+function loadPhoto(e,id){const file=e.target.files[0];if(!file)return;const url=URL.createObjectURL(file);document.getElementById(id).innerHTML=`<img src="${url}" alt="memory photo">`}
+function answer(){document.getElementById('quiz').innerHTML='<h3>Correct answer! 💖</h3><p>Every answer is right because Ikchuu is the whole reason for this quiz.</p><span style="font-size:3rem">🏆🌷✨</span>'}
+for(let i=0;i<32;i++){let s=document.createElement('span');s.className='sparkle';s.textContent=['✦','✧','♡','·'][Math.floor(Math.random()*4)];s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*3+'s';document.getElementById('intro').appendChild(s)}
+</script>
+</body>
+</html>
